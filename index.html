@@ -1,0 +1,1596 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyVerse HNBGU | UG NEP 2020 Syllabus, Notifications, Notes & PYQs</title>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        himalaya: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                            900: '#134e4a',
+                        },
+                        navy: {
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#080d1a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        .dark ::-webkit-scrollbar-thumb {
+            background: #334155;
+        }
+        /* Subtle Academic Dot Grid */
+        .academic-grid {
+            background-image: radial-gradient(#0d9488 0.8px, transparent 0.8px);
+            background-size: 24px 24px;
+        }
+        /* Marquee Ticker Animation */
+        @keyframes tickerScroll {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-ticker {
+            display: flex;
+            width: max-content;
+            animation: tickerScroll 32s linear infinite;
+        }
+        .animate-ticker:hover {
+            animation-play-state: paused;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-navy-950 dark:text-slate-100 transition-colors duration-300 antialiased selection:bg-himalaya-600 selection:text-white">
+
+    <!-- ==================== 0. LIVE UNIVERSITY NOTICE TICKER ==================== -->
+    <div class="bg-navy-900 text-white border-b border-slate-800 text-xs py-2 overflow-hidden relative z-50">
+        <div class="max-w-7xl mx-auto px-4 flex items-center gap-3">
+            <span class="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md bg-rose-600 text-white font-bold uppercase tracking-wider text-[10px]">
+                <span class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span> HNBGU Live
+            </span>
+            <div class="overflow-hidden flex-1">
+                <div class="animate-ticker gap-10 font-medium text-slate-200">
+                    <button onclick="openNoticeModal('not1')" class="hover:text-himalaya-400 transition-colors">
+                        📢 HNBGU Odd Semester (1st, 3rd & 5th Sem) Exam Form & Date Sheet 2026 Released — Check Schedule &rarr;
+                    </button>
+                    <button onclick="openNoticeModal('not2')" class="hover:text-himalaya-400 transition-colors">
+                        📘 NEP 2020 Revised 4-Year UG Syllabus (Major, Minor, MDC, AEC, SEC, VAC) PDFs Updated &rarr;
+                    </button>
+                    <button onclick="openNoticeModal('not3')" class="hover:text-himalaya-400 transition-colors">
+                        🏛️ Samarth Portal Registration & Mandatory ABC (APAAR) ID Linking Notice for All Campuses &rarr;
+                    </button>
+                    <!-- Duplicate for seamless loop -->
+                    <button onclick="openNoticeModal('not1')" class="hover:text-himalaya-400 transition-colors">
+                        📢 HNBGU Odd Semester (1st, 3rd & 5th Sem) Exam Form & Date Sheet 2026 Released — Check Schedule &rarr;
+                    </button>
+                    <button onclick="openNoticeModal('not2')" class="hover:text-himalaya-400 transition-colors">
+                        📘 NEP 2020 Revised 4-Year UG Syllabus (Major, Minor, MDC, AEC, SEC, VAC) PDFs Updated &rarr;
+                    </button>
+                    <button onclick="openNoticeModal('not3')" class="hover:text-himalaya-400 transition-colors">
+                        🏛️ Samarth Portal Registration & Mandatory ABC (APAAR) ID Linking Notice for All Campuses &rarr;
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 1. STICKY NAVBAR & HEADER ==================== -->
+    <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-white/95 dark:bg-navy-900/95 border-b border-slate-200 dark:border-slate-800 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20 gap-3">
+                
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-2.5 shrink-0 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-himalaya-600 to-navy-900 flex items-center justify-center text-white shadow-lg shadow-himalaya-600/20 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-mountain-sun text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="font-heading font-extrabold text-xl tracking-tight text-navy-900 dark:text-white">
+                            Study<span class="text-himalaya-600 dark:text-himalaya-400">Verse</span>
+                        </span>
+                        <span class="block text-[10px] font-semibold tracking-wide text-slate-500 dark:text-himalaya-300 -mt-1">
+                            By HNBGU Students • Srinagar Garhwal
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Live Search Bar (Desktop) -->
+                <div class="hidden xl:flex flex-1 max-w-sm relative">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                    <input 
+                        type="text" 
+                        id="globalSearchInput"
+                        placeholder="Search notices, NEP syllabus, notes, PYQs..." 
+                        class="w-full pl-9 pr-8 py-2 text-xs rounded-xl bg-slate-100 dark:bg-slate-800 border border-transparent focus:border-himalaya-500 focus:bg-white dark:focus:bg-navy-900 focus:outline-none transition-all placeholder:text-slate-400"
+                    >
+                    <button id="clearSearchBtn" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 text-xs">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+
+                <!-- Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-5 text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    <a href="#home" class="hover:text-himalaya-600 dark:hover:text-himalaya-400 transition-colors">Home</a>
+                    <a href="#notifications" class="hover:text-himalaya-600 dark:hover:text-himalaya-400 transition-colors flex items-center gap-1">
+                        <span>Important Notifications</span>
+                        <span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>
+                    </a>
+                    <a href="#syllabus" class="hover:text-himalaya-600 dark:hover:text-himalaya-400 transition-colors">NEP Syllabus</a>
+                    <a href="#notes" class="hover:text-himalaya-600 dark:hover:text-himalaya-400 transition-colors">Handwritten Notes</a>
+                    <a href="#pyqs" class="hover:text-himalaya-600 dark:hover:text-himalaya-400 transition-colors">PYQs</a>
+                    <a href="#community" class="hover:text-himalaya-600 dark:hover:text-himalaya-400 transition-colors">Student Community</a>
+                </nav>
+
+                <!-- Action Buttons -->
+                <div class="flex items-center gap-2">
+                    <button 
+                        id="themeToggleBtn" 
+                        aria-label="Toggle Dark Mode"
+                        class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-amber-400 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"
+                    >
+                        <i id="themeIcon" class="fa-solid fa-moon text-sm"></i>
+                    </button>
+
+                    <button 
+                        onclick="openModal('communityModal')" 
+                        class="px-3.5 py-2.5 rounded-xl bg-himalaya-600 hover:bg-himalaya-700 text-white text-xs font-bold shadow-sm shadow-himalaya-600/25 transition-all flex items-center gap-1.5"
+                    >
+                        <i class="fa-solid fa-users text-xs"></i>
+                        <span class="hidden sm:inline">Join HNBGU Group</span>
+                        <span class="sm:hidden">Join</span>
+                    </button>
+
+                    <button 
+                        id="mobileMenuBtn"
+                        aria-label="Open Navigation Menu"
+                        class="lg:hidden p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200"
+                    >
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile / Tablet Search & Navigation Drawer -->
+            <div id="mobileDrawer" class="hidden lg:hidden pb-4 space-y-3 border-t border-slate-100 dark:border-slate-800 pt-3">
+                <div class="relative xl:hidden">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                    <input 
+                        type="text" 
+                        id="mobileSearchInput"
+                        placeholder="Search HNBGU notices, NEP syllabus, notes, PYQs..." 
+                        class="w-full pl-9 pr-4 py-2 text-xs rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:border-himalaya-500"
+                    >
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs font-semibold">
+                    <a href="#home" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">🏠 Home</a>
+                    <a href="#notifications" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-rose-600 dark:text-rose-400">🔔 Important Notifications</a>
+                    <a href="#syllabus" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">📘 NEP 2020 Syllabus</a>
+                    <a href="#notes" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">✍️ Handwritten Notes</a>
+                    <a href="#pyqs" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">📝 PYQs & Quiz</a>
+                    <a href="#community" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">🤝 Student Community</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section id="home" class="relative overflow-hidden pt-10 pb-16 md:pt-14 md:pb-20 border-b border-slate-200 dark:border-slate-800">
+        <div class="absolute inset-0 academic-grid opacity-[0.08] dark:opacity-[0.14] pointer-events-none"></div>
+        <div class="absolute -top-24 right-0 w-96 h-96 bg-himalaya-500/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 left-0 w-96 h-96 bg-navy-800/10 dark:bg-himalaya-700/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <!-- Campus Badge -->
+            <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-himalaya-50 dark:bg-himalaya-900/40 border border-himalaya-200 dark:border-himalaya-700/60 text-himalaya-700 dark:text-himalaya-300 text-xs font-semibold mb-5">
+                <i class="fa-solid fa-building-columns"></i>
+                <span>For Birla Campus Srinagar • BGR Campus Pauri • SRT Campus Tehri & Affiliated Colleges</span>
+            </div>
+
+            <!-- Main Headline -->
+            <h1 class="font-heading font-extrabold text-3xl sm:text-5xl lg:text-6xl tracking-tight text-navy-900 dark:text-white max-w-4xl mx-auto leading-[1.15]">
+                HNBGU UG Students' Complete <span class="text-transparent bg-clip-text bg-gradient-to-r from-himalaya-600 to-teal-500 dark:from-himalaya-400 dark:to-emerald-300">NEP 2020 Academic Hub</span>
+            </h1>
+
+            <!-- Subheadline -->
+            <p class="mt-4 text-sm sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto leading-relaxed">
+                A student-led initiative by <strong class="text-navy-900 dark:text-white">StudyVerse HNBGU Group</strong> providing instant University Notices, Semester-wise NEP Syllabus, Senior Handwritten Notes, and Past Year Papers for <strong class="text-himalaya-700 dark:text-himalaya-400">B.Sc, B.A, B.Com, BBA & BCA</strong>.
+            </p>
+
+            <!-- Quick Course Filter Pills -->
+            <div class="mt-7 flex flex-wrap items-center justify-center gap-2 sm:gap-2.5">
+                <button onclick="quickFilterCourse('All')" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-navy-900 dark:bg-himalaya-600 text-white shadow-sm hover:opacity-90 transition-all">
+                    🎓 All UG Courses
+                </button>
+                <button onclick="quickFilterCourse('B.Sc')" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-himalaya-500 hover:text-himalaya-600 dark:hover:text-himalaya-400 shadow-sm transition-all">
+                    🔬 B.Sc (PCM / CBZ)
+                </button>
+                <button onclick="quickFilterCourse('B.A')" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-himalaya-500 hover:text-himalaya-600 dark:hover:text-himalaya-400 shadow-sm transition-all">
+                    📚 B.A (Arts / Humanities)
+                </button>
+                <button onclick="quickFilterCourse('B.Com')" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-himalaya-500 hover:text-himalaya-600 dark:hover:text-himalaya-400 shadow-sm transition-all">
+                    📊 B.Com
+                </button>
+                <button onclick="quickFilterCourse('BCA / BBA')" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-himalaya-500 hover:text-himalaya-600 dark:hover:text-himalaya-400 shadow-sm transition-all">
+                    💻 BCA / BBA
+                </button>
+                <button onclick="quickFilterCourse('NEP AEC/SEC/VAC')" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-himalaya-500 hover:text-himalaya-600 dark:hover:text-himalaya-400 shadow-sm transition-all">
+                    ⚡ NEP AEC / SEC / VAC
+                </button>
+            </div>
+
+            <!-- Key Community Stats -->
+            <div class="mt-10 grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
+                <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                    <div class="font-heading font-extrabold text-2xl sm:text-3xl text-himalaya-600 dark:text-himalaya-400">15,000+</div>
+                    <div class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400 mt-1">HNBGU Students</div>
+                </div>
+                <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                    <div class="font-heading font-extrabold text-2xl sm:text-3xl text-navy-900 dark:text-white">450+</div>
+                    <div class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400 mt-1">NEP Handwritten Notes</div>
+                </div>
+                <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                    <div class="font-heading font-extrabold text-2xl sm:text-3xl text-emerald-600 dark:text-emerald-400">100%</div>
+                    <div class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400 mt-1">Updated NEP Syllabus</div>
+                </div>
+                <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                    <div class="font-heading font-extrabold text-2xl sm:text-3xl text-amber-500">5+ Years</div>
+                    <div class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400 mt-1">University PYQs</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. IMPORTANT UNIVERSITY NOTIFICATIONS BOARD ==================== -->
+    <section id="notifications" class="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-8">
+            <div>
+                <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-rose-600 dark:text-rose-400">
+                    <i class="fa-solid fa-bullhorn"></i> Official Circulars & Alerts
+                </div>
+                <h2 class="font-heading font-bold text-2xl sm:text-3xl text-navy-900 dark:text-white mt-1">Important HNBGU Notifications Board</h2>
+                <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Verified exam date sheets, Samarth portal alerts, practical schedules & scholarship notices.</p>
+            </div>
+
+            <!-- Notification Category Filter Tabs -->
+            <div id="noticeCategoryTabs" class="flex flex-wrap gap-2">
+                <button data-notice-cat="All" class="notice-tab active px-3.5 py-2 rounded-xl text-xs font-bold bg-navy-900 dark:bg-himalaya-600 text-white shadow-sm transition-all">All Notices</button>
+                <button data-notice-cat="Exam & Date Sheet" class="notice-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-himalaya-500 transition-all">Exam & Date Sheet</button>
+                <button data-notice-cat="Results" class="notice-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-himalaya-500 transition-all">Results</button>
+                <button data-notice-cat="Admission / Samarth Portal" class="notice-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-himalaya-500 transition-all">Admission / Samarth</button>
+                <button data-notice-cat="Scholarship & Campus" class="notice-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-himalaya-500 transition-all">Scholarship & Campus</button>
+            </div>
+        </div>
+
+        <!-- Notifications List Container -->
+        <div id="notificationsList" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- Dynamically injected via JS -->
+        </div>
+    </section>
+
+    <!-- ==================== 4. HNBGU NEP 2020 UG SYLLABUS EXPLORER ==================== -->
+    <section id="syllabus" class="py-14 bg-slate-100/80 dark:bg-navy-900/60 border-y border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-himalaya-600 dark:text-himalaya-400">
+                        <i class="fa-solid fa-sitemap mr-1"></i> NEP 4-Year UG Curriculum Framework
+                    </span>
+                    <h2 class="font-heading font-bold text-2xl sm:text-3xl text-navy-900 dark:text-white mt-1">HNBGU NEP 2020 Syllabus Explorer</h2>
+                    <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Select your UG Course & Semester to view Major, Minor, MDC, AEC, SEC & VAC papers with credits.</p>
+                </div>
+
+                <!-- Interactive Course & Semester Selectors -->
+                <div class="flex flex-wrap items-center gap-3 bg-white dark:bg-slate-800 p-3 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm">
+                    <div>
+                        <label for="syllabusCourseSelect" class="block text-[10px] font-bold uppercase text-slate-400 mb-1">UG Programme</label>
+                        <select id="syllabusCourseSelect" class="px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-navy-900 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-bold text-navy-900 dark:text-white focus:outline-none focus:border-himalaya-500">
+                            <option value="B.Sc">B.Sc (Science - PCM/CBZ)</option>
+                            <option value="B.A">B.A (Arts & Humanities)</option>
+                            <option value="B.Com">B.Com (Commerce)</option>
+                            <option value="BCA">BCA (Computer Applications)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="syllabusSemSelect" class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Semester</label>
+                        <select id="syllabusSemSelect" class="px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-navy-900 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-bold text-navy-900 dark:text-white focus:outline-none focus:border-himalaya-500">
+                            <option value="Sem 1">Semester 1 (Odd)</option>
+                            <option value="Sem 2">Semester 2 (Even)</option>
+                            <option value="Sem 3">Semester 3 (Odd)</option>
+                            <option value="Sem 4">Semester 4 (Even)</option>
+                            <option value="Sem 5">Semester 5 (Odd)</option>
+                            <option value="Sem 6">Semester 6 (Even)</option>
+                        </select>
+                    </div>
+                    <div class="self-end">
+                        <button onclick="downloadCompleteSemSyllabus()" class="px-4 py-2 rounded-xl bg-himalaya-600 hover:bg-himalaya-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition-all flex items-center gap-1.5">
+                            <i class="fa-solid fa-file-pdf"></i> Full Sem PDF
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Credit Summary Strip -->
+            <div id="syllabusCreditSummary" class="mb-6 p-4 rounded-2xl bg-navy-900 text-white flex flex-wrap items-center justify-between gap-4">
+                <!-- Populated dynamically -->
+            </div>
+
+            <!-- Syllabus Papers Grid (Major, Minor, MDC, AEC, SEC, VAC) -->
+            <div id="syllabusGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Dynamically injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. HNBGU TOPPER HANDWRITTEN NOTES & PYQs ==================== -->
+    <section id="notes" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-himalaya-600 dark:text-himalaya-400">Curated By Campus Seniors</span>
+                <h2 class="font-heading font-bold text-2xl sm:text-3xl text-navy-900 dark:text-white mt-1">HNBGU Topper Handwritten Notes</h2>
+                <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Exam-oriented crisp notes prepared by Birla, BGR & SRT Campus semester toppers.</p>
+            </div>
+
+            <!-- Stream Filter Tabs -->
+            <div id="notesStreamTabs" class="flex flex-wrap gap-2">
+                <button data-stream="All" class="stream-tab active px-3.5 py-2 rounded-xl text-xs font-bold bg-himalaya-600 text-white shadow-sm transition-all">All Streams</button>
+                <button data-stream="B.Sc" class="stream-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-himalaya-500 transition-all">B.Sc</button>
+                <button data-stream="B.A" class="stream-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-himalaya-500 transition-all">B.A</button>
+                <button data-stream="B.Com" class="stream-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-himalaya-500 transition-all">B.Com</button>
+                <button data-stream="BCA / BBA" class="stream-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-himalaya-500 transition-all">BCA / BBA</button>
+                <button data-stream="NEP AEC/SEC/VAC" class="stream-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-himalaya-500 transition-all">AEC / SEC / VAC</button>
+            </div>
+        </div>
+
+        <!-- Notes Cards Grid -->
+        <div id="notesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Dynamically injected via JS -->
+        </div>
+    </section>
+
+    <!-- ==================== 5B. PREVIOUS YEAR QUESTION PAPERS (2022-2026) & QUICK QUIZ ==================== -->
+    <section id="pyqs" class="py-14 bg-slate-100/80 dark:bg-navy-900/60 border-y border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Exam Archive & MCQ Practice</span>
+                    <h2 class="font-heading font-bold text-2xl sm:text-3xl text-navy-900 dark:text-white mt-1">HNBGU Previous Year Papers (2022–2026)</h2>
+                    <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Download past semester papers or practice NEP objective/mid-term MCQs online.</p>
+                </div>
+
+                <!-- Year Tabs -->
+                <div id="pyqYearTabs" class="inline-flex p-1 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 self-start">
+                    <button data-year="2026" class="year-tab active px-3.5 py-1.5 rounded-lg text-xs font-bold bg-himalaya-600 text-white transition-all">2026</button>
+                    <button data-year="2025" class="year-tab px-3.5 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-himalaya-600 transition-all">2025</button>
+                    <button data-year="2024" class="year-tab px-3.5 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-himalaya-600 transition-all">2024</button>
+                    <button data-year="2023" class="year-tab px-3.5 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-himalaya-600 transition-all">2023</button>
+                    <button data-year="2022" class="year-tab px-3.5 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-himalaya-600 transition-all">2022</button>
+                </div>
+            </div>
+
+            <!-- PYQ Cards Grid -->
+            <div id="pyqGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <!-- Dynamically injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. STUDENT COMMUNITY, SGPA CALCULATOR & STUDY TIMER ==================== -->
+    <section id="community" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+            <span class="text-xs font-bold uppercase tracking-wider text-himalaya-600 dark:text-himalaya-400">By Students, For Students</span>
+            <h2 class="font-heading font-bold text-2xl sm:text-3xl text-navy-900 dark:text-white mt-1">StudyVerse HNBGU Community & Student Utilities</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            
+            <!-- Left 7 Cols: Core Team Contributors & WhatsApp/Telegram Community -->
+            <div class="lg:col-span-7 space-y-6">
+                
+                <!-- Join WhatsApp & Telegram Study Groups -->
+                <div class="p-6 rounded-2xl bg-gradient-to-br from-navy-900 to-himalaya-900 text-white shadow-lg border border-slate-800">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <span class="px-2.5 py-1 rounded-md bg-white/10 text-himalaya-300 text-[11px] font-bold uppercase tracking-wider">Official Student Network</span>
+                            <h3 class="font-heading font-bold text-xl mt-2">Join 15,000+ HNBGU Peers on WhatsApp & Telegram</h3>
+                            <p class="text-xs sm:text-sm text-slate-300 mt-1.5 leading-relaxed">
+                                Get instant Samarth portal help, practical viva questions, exam centre updates, and direct doubt-solving with seniors from Birla, BGR & SRT Campuses.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-5 flex flex-wrap gap-3">
+                        <button onclick="showToast('Opening StudyVerse HNBGU Official WhatsApp Community link...')" class="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-navy-950 font-bold text-xs sm:text-sm transition-all flex items-center gap-2 shadow-md">
+                            <i class="fa-brands fa-whatsapp text-base"></i> Join WhatsApp Channel
+                        </button>
+                        <button onclick="showToast('Opening StudyVerse HNBGU Telegram Notes Bot...')" class="px-4 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-600 text-white font-bold text-xs sm:text-sm transition-all flex items-center gap-2 shadow-md">
+                            <i class="fa-brands fa-telegram text-base"></i> Join Telegram Archive
+                        </button>
+                    </div>
+                </div>
+
+                <!-- StudyVerse HNBGU Core Student Team / Contributors -->
+                <div class="p-6 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="font-heading font-bold text-lg text-navy-900 dark:text-white">
+                            <i class="fa-solid fa-user-group text-himalaya-600 mr-1.5"></i> StudyVerse HNBGU Core Student Team
+                        </h3>
+                        <button onclick="openModal('communityModal')" class="text-xs font-bold text-himalaya-600 dark:text-himalaya-400 hover:underline">
+                            + Contribute Notes
+                        </button>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-100 dark:border-slate-700">
+                            <div class="w-10 h-10 rounded-full bg-himalaya-600 text-white font-heading font-bold flex items-center justify-center text-sm mb-2.5">AS</div>
+                            <h4 class="font-heading font-bold text-sm text-navy-900 dark:text-white">Aditya Semwal</h4>
+                            <p class="text-[11px] font-semibold text-himalaya-600 dark:text-himalaya-400">B.Sc (PCM) • Birla Campus</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Coordinator & Physics Notes Curator</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-100 dark:border-slate-700">
+                            <div class="w-10 h-10 rounded-full bg-navy-800 text-white font-heading font-bold flex items-center justify-center text-sm mb-2.5">PN</div>
+                            <h4 class="font-heading font-bold text-sm text-navy-900 dark:text-white">Priyanka Negi</h4>
+                            <p class="text-[11px] font-semibold text-himalaya-600 dark:text-himalaya-400">B.A (Hons) • BGR Campus Pauri</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">NEP Syllabus & Humanities Lead</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-100 dark:border-slate-700">
+                            <div class="w-10 h-10 rounded-full bg-emerald-600 text-white font-heading font-bold flex items-center justify-center text-sm mb-2.5">RB</div>
+                            <h4 class="font-heading font-bold text-sm text-navy-900 dark:text-white">Rohan Bisht</h4>
+                            <p class="text-[11px] font-semibold text-himalaya-600 dark:text-himalaya-400">BCA / B.Com • SRT Campus Tehri</p>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">PYQ Bank & Samarth Helpdesk</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right 5 Cols: HNBGU NEP SGPA/CGPA Calculator & Pomodoro Focus Timer -->
+            <div class="lg:col-span-5 space-y-6">
+                
+                <!-- HNBGU NEP SGPA/CGPA to Percentage Calculator -->
+                <div class="p-6 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+                    <div class="flex items-center justify-between mb-3">
+                        <h3 class="font-heading font-bold text-lg text-navy-900 dark:text-white">
+                            <i class="fa-solid fa-calculator text-himalaya-600 mr-1.5"></i> HNBGU NEP SGPA Calculator
+                        </h3>
+                        <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-himalaya-50 dark:bg-himalaya-900/50 text-himalaya-700 dark:text-himalaya-300">NEP Grading</span>
+                    </div>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">
+                        Convert your HNBGU Semester SGPA or CGPA into official percentage & division.
+                    </p>
+
+                    <div class="space-y-3">
+                        <div>
+                            <label for="sgpaInput" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1">Enter SGPA / CGPA (Scale of 10)</label>
+                            <div class="flex gap-2">
+                                <input 
+                                    type="number" 
+                                    id="sgpaInput" 
+                                    step="0.01" 
+                                    min="0" 
+                                    max="10" 
+                                    placeholder="e.g. 8.45" 
+                                    class="flex-1 px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-bold focus:outline-none focus:border-himalaya-500"
+                                >
+                                <button onclick="calculateHnbguPercentage()" class="px-4 py-2.5 rounded-xl bg-himalaya-600 hover:bg-himalaya-700 text-white text-xs sm:text-sm font-bold transition-colors">
+                                    Calculate
+                                </button>
+                            </div>
+                        </div>
+
+                        <div id="sgpaResultBox" class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700 flex items-center justify-between">
+                            <div>
+                                <div class="text-[11px] text-slate-500 dark:text-slate-400">Equivalent Percentage</div>
+                                <div id="sgpaPercentageText" class="font-heading font-extrabold text-xl text-himalaya-600 dark:text-himalaya-400">-- %</div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-[11px] text-slate-500 dark:text-slate-400">Grade / Division</div>
+                                <div id="sgpaDivisionText" class="text-xs font-bold text-navy-900 dark:text-white">Enter SGPA above</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Compact Pomodoro Focus Timer -->
+                <div class="p-5 rounded-2xl bg-navy-900 text-white border border-slate-800 shadow-md">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-xs font-bold uppercase tracking-wider text-himalaya-400">
+                            <i class="fa-solid fa-stopwatch mr-1"></i> Exam Focus Pomodoro
+                        </span>
+                        <span class="text-[11px] text-slate-400">25 Min Session</span>
+                    </div>
+                    <div class="flex items-center justify-between gap-4">
+                        <div id="pomodoroDisplay" class="font-heading font-extrabold text-4xl tabular-nums text-white">25:00</div>
+                        <div class="flex gap-2">
+                            <button id="startTimerBtn" onclick="togglePomodoro()" class="px-4 py-2 rounded-xl bg-himalaya-500 hover:bg-himalaya-600 text-navy-950 font-bold text-xs transition-all flex items-center gap-1.5">
+                                <i class="fa-solid fa-play"></i> <span>Start</span>
+                            </button>
+                            <button onclick="resetPomodoro()" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-xs transition-all">
+                                <i class="fa-solid fa-rotate-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. FOOTER ==================== -->
+    <footer class="bg-navy-900 text-slate-300 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Brand Info -->
+                <div class="space-y-3">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-xl bg-himalaya-600 flex items-center justify-center text-white">
+                            <i class="fa-solid fa-mountain-sun"></i>
+                        </div>
+                        <div>
+                            <span class="font-heading font-extrabold text-lg text-white">Study<span class="text-himalaya-400">Verse</span></span>
+                            <span class="block text-[10px] text-slate-400 -mt-1">HNBGU Srinagar Garhwal</span>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                        An independent student-driven academic portal for Hemvati Nandan Bahuguna Garhwal University (Central University) UG students.
+                    </p>
+                </div>
+
+                <!-- University Portals -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-xs uppercase tracking-wider mb-3.5">Quick Links</h4>
+                    <ul class="space-y-2 text-xs sm:text-sm text-slate-400">
+                        <li><a href="#notifications" class="hover:text-himalaya-400 transition-colors">HNBGU Exam Date Sheets</a></li>
+                        <li><a href="#syllabus" class="hover:text-himalaya-400 transition-colors">NEP 2020 Syllabus (Sem 1–6)</a></li>
+                        <li><a href="#notes" class="hover:text-himalaya-400 transition-colors">Topper Handwritten Notes</a></li>
+                        <li><a href="#pyqs" class="hover:text-himalaya-400 transition-colors">PYQ Archive (2022–2026)</a></li>
+                    </ul>
+                </div>
+
+                <!-- Campuses Covered -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-xs uppercase tracking-wider mb-3.5">Campuses Covered</h4>
+                    <ul class="space-y-2 text-xs sm:text-sm text-slate-400">
+                        <li>• Birla Campus, Srinagar Garhwal</li>
+                        <li>• Chauras Campus, Tehri Garhwal</li>
+                        <li>• BGR Campus, Pauri Garhwal</li>
+                        <li>• SRT Campus, Badshahithaul & Affiliated Colleges</li>
+                    </ul>
+                </div>
+
+                <!-- Student Updates Form -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-xs uppercase tracking-wider mb-3.5">Exam Alert Subscription</h4>
+                    <p class="text-xs text-slate-400 mb-3">Get instant alerts when HNBGU releases exam forms, date sheets, or semester results.</p>
+                    <form id="newsletterForm" class="space-y-2">
+                        <input 
+                            type="email" 
+                            required 
+                            id="newsletterEmail"
+                            placeholder="yourname@gmail.com" 
+                            class="w-full px-3.5 py-2 rounded-xl bg-slate-800 border border-slate-700 text-xs text-white placeholder:text-slate-500 focus:outline-none focus:border-himalaya-500"
+                        >
+                        <button type="submit" class="w-full py-2 rounded-xl bg-himalaya-600 hover:bg-himalaya-500 text-white font-semibold text-xs transition-colors">
+                            Get Free Alerts
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="mt-10 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; 2026 StudyVerse HNBGU Student Group. Disclaimer: Student-run portal; verify official circulars at hnbgu.ac.in.</p>
+                <div class="flex gap-4">
+                    <a href="#home" class="hover:text-slate-300">Srinagar Garhwal, UK</a>
+                    <a href="#community" class="hover:text-slate-300">Contribute Notes</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODALS & TOAST ==================== -->
+
+    <!-- 1. Official Notice Circular Modal -->
+    <div id="noticeModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-950/75 backdrop-blur-sm">
+        <div class="bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl">
+            <div class="p-5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between bg-slate-50 dark:bg-slate-800/70">
+                <div>
+                    <span id="noticeModalCat" class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded bg-rose-100 dark:bg-rose-950 text-rose-700 dark:text-rose-300">Exam Notice</span>
+                    <h3 id="noticeModalTitle" class="font-heading font-bold text-base sm:text-lg text-navy-900 dark:text-white mt-1.5">Notice Title</h3>
+                </div>
+                <button onclick="closeModal('noticeModal')" class="w-8 h-8 rounded-lg bg-white dark:bg-slate-800 text-slate-500 hover:text-slate-800 dark:hover:text-white flex items-center justify-center border border-slate-200 dark:border-slate-700">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="p-6 space-y-4 max-h-[65vh] overflow-y-auto">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400 border-b border-dashed border-slate-200 dark:border-slate-700 pb-3">
+                    <span><strong>Ref No:</strong> <span id="noticeModalRef">HNBGU/Exam/2026/412</span></span>
+                    <span><strong>Issued Date:</strong> <span id="noticeModalDate">08 Dec 2026</span></span>
+                </div>
+                <div id="noticeModalBody" class="text-sm text-slate-700 dark:text-slate-200 leading-relaxed space-y-3">
+                    <!-- Circular details injected via JS -->
+                </div>
+            </div>
+            <div class="p-4 bg-slate-50 dark:bg-slate-800/50 border-t border-slate-200 dark:border-slate-800 flex items-center justify-end gap-3">
+                <button onclick="closeModal('noticeModal')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">Close</button>
+                <button id="noticeDownloadBtn" class="px-5 py-2 rounded-xl bg-himalaya-600 hover:bg-himalaya-700 text-white text-xs sm:text-sm font-semibold flex items-center gap-2 shadow-sm">
+                    <i class="fa-solid fa-file-pdf"></i> Download Circular PDF
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Unit-wise NEP Syllabus Modal -->
+    <div id="syllabusUnitModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-950/75 backdrop-blur-sm">
+        <div class="bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl">
+            <div class="p-5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between bg-himalaya-600 text-white">
+                <div>
+                    <span id="sylModalBadge" class="text-xs font-semibold uppercase tracking-wider text-himalaya-100">MAJOR • 4 CREDITS</span>
+                    <h3 id="sylModalTitle" class="font-heading font-bold text-lg">Paper Title</h3>
+                </div>
+                <button onclick="closeModal('syllabusUnitModal')" class="w-8 h-8 rounded-lg bg-white/15 hover:bg-white/25 text-white flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div id="sylModalUnits" class="p-6 max-h-[65vh] overflow-y-auto space-y-3 text-sm">
+                <!-- Units I to IV injected via JS -->
+            </div>
+            <div class="p-4 bg-slate-50 dark:bg-slate-800/50 border-t border-slate-200 dark:border-slate-800 flex items-center justify-end gap-3">
+                <button onclick="closeModal('syllabusUnitModal')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">Close</button>
+                <button id="sylModalDownloadBtn" class="px-5 py-2 rounded-xl bg-navy-900 dark:bg-himalaya-600 hover:opacity-90 text-white text-xs sm:text-sm font-semibold flex items-center gap-2">
+                    <i class="fa-solid fa-download"></i> Download Syllabus PDF
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Handwritten Note Preview Modal -->
+    <div id="notePreviewModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-950/75 backdrop-blur-sm">
+        <div class="bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl">
+            <div class="p-5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+                <div>
+                    <span id="modalNoteBadge" class="text-xs font-bold px-2.5 py-0.5 rounded-md bg-himalaya-50 dark:bg-himalaya-900/50 text-himalaya-700 dark:text-himalaya-300">Stream</span>
+                    <h3 id="modalNoteTitle" class="font-heading font-bold text-lg text-navy-900 dark:text-white mt-1">Note Title</h3>
+                </div>
+                <button onclick="closeModal('notePreviewModal')" class="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-800 dark:hover:text-white flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="p-6 space-y-4 max-h-[65vh] overflow-y-auto">
+                <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 dark:text-slate-400 bg-slate-50 dark:bg-slate-800/60 p-3 rounded-xl">
+                    <span><i class="fa-solid fa-user-graduate text-himalaya-600 mr-1"></i> <strong id="modalNoteAuthor">Author</strong></span>
+                    <span><i class="fa-regular fa-file-pdf text-rose-500 mr-1"></i> <span id="modalNotePages">24 Pages</span></span>
+                    <span><i class="fa-solid fa-check-circle text-emerald-500 mr-1"></i> HNBGU NEP Pattern</span>
+                </div>
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Sample Exam-Oriented Notes Preview</h4>
+                    <div id="modalNoteContent" class="p-4 rounded-xl bg-amber-50/70 dark:bg-slate-800 border border-amber-200/80 dark:border-slate-700 text-sm text-slate-700 dark:text-slate-200 leading-relaxed whitespace-pre-line font-mono">
+                    </div>
+                </div>
+            </div>
+            <div class="p-4 bg-slate-50 dark:bg-slate-800/50 border-t border-slate-200 dark:border-slate-800 flex items-center justify-end gap-3">
+                <button onclick="closeModal('notePreviewModal')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">Close</button>
+                <button id="modalDownloadBtn" class="px-5 py-2 rounded-xl bg-himalaya-600 hover:bg-himalaya-700 text-white text-xs sm:text-sm font-semibold flex items-center gap-2 shadow-sm">
+                    <i class="fa-solid fa-download"></i> Download Full PDF
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. Interactive HNBGU MCQ Practice Modal -->
+    <div id="quizModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-950/75 backdrop-blur-sm">
+        <div class="bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl">
+            <div class="p-5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between bg-navy-900 text-white">
+                <div>
+                    <span id="quizModalYear" class="text-xs font-semibold uppercase tracking-wider text-himalaya-400">HNBGU NEP Mid-Term / Objective Prep</span>
+                    <h3 id="quizModalTitle" class="font-heading font-bold text-lg">PYQ Practice Quiz</h3>
+                </div>
+                <button onclick="closeModal('quizModal')" class="w-8 h-8 rounded-lg bg-white/15 hover:bg-white/25 text-white flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div id="quizBody" class="p-6 max-h-[65vh] overflow-y-auto space-y-5"></div>
+            <div class="p-4 bg-slate-50 dark:bg-slate-800/60 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
+                <div id="quizScoreBanner" class="text-xs sm:text-sm font-bold text-himalaya-600 dark:text-himalaya-400">
+                    Select answers & submit to check score
+                </div>
+                <div class="flex gap-2">
+                    <button onclick="closeModal('quizModal')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700">Close</button>
+                    <button onclick="evaluateQuiz()" class="px-5 py-2 rounded-xl bg-himalaya-600 hover:bg-himalaya-700 text-white text-xs sm:text-sm font-semibold shadow-sm">
+                        Submit Answers
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. Student Community / Contribute Notes Modal -->
+    <div id="communityModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-950/75 backdrop-blur-sm">
+        <div class="bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-md w-full p-6 shadow-2xl">
+            <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 rounded-lg bg-himalaya-600 text-white flex items-center justify-center">
+                        <i class="fa-solid fa-mountain-sun text-sm"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-navy-900 dark:text-white">Join StudyVerse HNBGU</h3>
+                </div>
+                <button onclick="closeModal('communityModal')" class="text-slate-400 hover:text-slate-600 dark:hover:text-white">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">Register as an HNBGU UG student to get campus alerts or submit your handwritten notes to help juniors.</p>
+            <form onsubmit="handleCommunitySubmit(event)" class="space-y-3.5">
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1">Full Name</label>
+                    <input type="text" required placeholder="e.g. Saurabh Rawat" class="w-full px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:border-himalaya-500">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1">Campus / College</label>
+                        <select class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-semibold focus:outline-none focus:border-himalaya-500">
+                            <option>Birla Campus Srinagar</option>
+                            <option>Chauras Campus</option>
+                            <option>BGR Campus Pauri</option>
+                            <option>SRT Campus Tehri</option>
+                            <option>Affiliated College</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1">UG Course</label>
+                        <select class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-semibold focus:outline-none focus:border-himalaya-500">
+                            <option>B.Sc (PCM / CBZ)</option>
+                            <option>B.A (Arts)</option>
+                            <option>B.Com</option>
+                            <option>BCA / BBA</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1">Email or WhatsApp Number</label>
+                    <input type="text" required placeholder="student@hnbgu.edu.in / 98XXXXXXXX" class="w-full px-3.5 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:border-himalaya-500">
+                </div>
+                <button type="submit" class="w-full py-2.5 rounded-xl bg-himalaya-600 hover:bg-himalaya-700 text-white font-bold text-sm shadow-md transition-all">
+                    Join StudyVerse Community
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 6. Toast Banner -->
+    <div id="toastNotification" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="flex items-center gap-3 px-4 py-3 rounded-xl bg-navy-900 dark:bg-slate-800 text-white border border-slate-700 shadow-xl text-xs sm:text-sm font-medium">
+            <i class="fa-solid fa-circle-check text-himalaya-400 text-base"></i>
+            <span id="toastMessage">Action completed!</span>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT DATA & LOGIC ==================== -->
+    <script>
+        // -------------------- 1. HNBGU NOTIFICATIONS DATA --------------------
+        const notificationsData = [
+            {
+                id: "not1",
+                category: "Exam & Date Sheet",
+                isNew: true,
+                date: "08 Dec 2026",
+                ref: "HNBGU/COE/NEP-ODD/2026/819",
+                title: "B.Sc, B.A, B.Com & BCA 1st, 3rd & 5th Semester Exam Form & Tentative Date Sheet 2026",
+                summary: "Online examination forms via Samarth Portal are open for NEP UG Odd Semesters. Exams scheduled to commence from 22 Dec 2026.",
+                fullText: "All regular and back-paper students of B.Sc, B.A, B.Com, BBA, and BCA (NEP 2020 1st, 3rd, and 5th Semesters) across Birla, BGR, SRT campuses and affiliated colleges are notified that the online examination form submission window on hnbgu.samarth.edu.in is active. Students must verify their Major, Minor, MDC, AEC, SEC, and VAC paper codes with their respective departments before locking the form."
+            },
+            {
+                id: "not2",
+                category: "Admission / Samarth Portal",
+                isNew: true,
+                date: "05 Dec 2026",
+                ref: "HNBGU/ACAD/NEP-SYL/2026/304",
+                title: "NEP 2020 Revised 4-Year UG Syllabus & Mandatory ABC (APAAR) ID Verification",
+                summary: "Updated credit structure for Skill Enhancement (SEC) & Value Added Courses (VAC) along with DigiLocker ABC ID linking instructions.",
+                fullText: "As per UGC & HNBGU Academic Council guidelines under NEP 2020, every UG student must generate their 12-digit Academic Bank of Credits (ABC / APAAR) ID via DigiLocker and update it on the HNBGU Samarth Student Portal. Admit cards for semester examinations will only be generated for ABC-verified profiles."
+            },
+            {
+                id: "not3",
+                category: "Exam & Date Sheet",
+                isNew: true,
+                date: "02 Dec 2026",
+                ref: "HNBGU/BIRLA/PRAC/2026/118",
+                title: "Birla Campus Srinagar: Mid-Sem Internal & Lab Practical Examination Schedule",
+                summary: "Department-wise schedule for Physics, Chemistry, Botany, Zoology & Computer Science practical files and viva-voce.",
+                fullText: "Students of B.Sc (PCM/CBZ) and BCA at Birla & Chauras Campus, Srinagar Garhwal are informed that internal sessional tests and lab practical assessments will be conducted between 12 Dec and 18 Dec 2026. Bring duly signed practical records and university ID cards."
+            },
+            {
+                id: "not4",
+                category: "Results",
+                isNew: false,
+                date: "26 Nov 2026",
+                ref: "HNBGU/RES/EVEN-2026/552",
+                title: "Declaration of UG Even Semester (2nd & 4th Sem) Result & Back Paper / Improvement Form",
+                summary: "Students can download their NEP Grade Card from the Samarth portal. Re-evaluation & Back Paper forms open for 10 days.",
+                fullText: "The results for B.A, B.Sc, and B.Com Even Semesters have been declared on the HNBGU Samarth Portal. Students having 'Back' in any Major/Minor paper or wishing to apply for scrutiny/improvement may submit the online application within the stipulated deadline."
+            },
+            {
+                id: "not5",
+                category: "Scholarship & Campus",
+                isNew: false,
+                date: "20 Nov 2026",
+                ref: "HNBGU/DSW/NSP/2026/094",
+                title: "National Scholarship Portal (NSP) & Uttarakhand State Scholarship Biometric Verification",
+                summary: "Mandatory document and biometric verification at Dean Students' Welfare (DSW) Office, Srinagar Garhwal.",
+                fullText: "All SC/ST/OBC/EWS and Central Sector Scheme scholarship applicants of HNBGU campuses are required to submit hard copies of their NSP application, fee receipt, previous semester mark sheet, and domicile certificate at the DSW office for institute-level verification."
+            }
+        ];
+
+        // -------------------- 2. NEP 2020 SYLLABUS DATA --------------------
+        const nepSyllabusDB = {
+            "B.Sc": {
+                "Sem 1": [
+                    { type: "Major (DSC-1)", credits: 4, code: "PHYS-101", title: "Mechanics & Properties of Matter", units: ["Unit I: Vectors, Coordinate Systems & Laws of Motion", "Unit II: Rotational Dynamics & Moment of Inertia", "Unit III: Gravitation & Central Force Motion", "Unit IV: Elasticity, Surface Tension & Fluid Viscosity"] },
+                    { type: "Minor (DSM-1)", credits: 4, code: "MATH-101", title: "Differential Calculus & Matrices", units: ["Unit I: Limit, Continuity & Successive Differentiation", "Unit II: Leibnitz Theorem & Taylor's Expansion", "Unit III: Partial Differentiation & Euler's Theorem", "Unit IV: Rank of Matrix, Eigenvalues & Cayley-Hamilton"] },
+                    { type: "MDC", credits: 3, code: "MDC-104", title: "Fundamentals of Environmental Science", units: ["Unit I: Ecosystems & Biodiversity of Himalayas", "Unit II: Natural Resources & Conservation", "Unit III: Environmental Pollution & Solid Waste", "Unit IV: Disaster Management in Uttarakhand"] },
+                    { type: "AEC", credits: 2, code: "AEC-101", title: "English Communication / Hindi Bhasha", units: ["Unit I: Communication Theory & Barriers", "Unit II: Formal Letter, Report & Notice Writing", "Unit III: Comprehension & Precis Writing", "Unit IV: Oral Presentation & Group Discussion"] },
+                    { type: "SEC", credits: 3, code: "SEC-108", title: "Basic Instrumentation & Lab Skills", units: ["Unit I: Vernier Callipers, Screw Gauge & Error Analysis", "Unit II: Multimeter, CRO & Function Generator", "Unit III: Power Supply & Soldering Techniques", "Unit IV: Hands-on Calibration Workshop"] },
+                    { type: "VAC", credits: 2, code: "VAC-102", title: "Understanding India & Constitutional Values", units: ["Unit I: Heritage & Cultural Diversity of India", "Unit II: Indian Freedom Struggle & Constitution", "Unit III: Fundamental Rights & Duties", "Unit IV: Sustainable Development Goals"] }
+                ],
+                "Sem 2": [
+                    { type: "Major (DSC-2)", credits: 4, code: "PHYS-151", title: "Electricity & Magnetism", units: ["Unit I: Electrostatics & Gauss's Law Applications", "Unit II: Dielectrics & Capacitance", "Unit III: Magnetostatics, Biot-Savart & Ampere's Law", "Unit IV: Electromagnetic Induction & Maxwell's Equations"] },
+                    { type: "Minor (DSM-2)", credits: 4, code: "CHEM-151", title: "Atomic Structure & Chemical Bonding", units: ["Unit I: Quantum Numbers & Schrodinger Equation", "Unit II: Periodicity of Elements", "Unit III: Ionic & Covalent Bonding (VSEPR & MOT)", "Unit IV: Weak Chemical Forces"] },
+                    { type: "MDC", credits: 3, code: "MDC-152", title: "Basics of Data Analytics & Spreadsheets", units: ["Unit I: Introduction to Data Types", "Unit II: Excel Formulas & Pivot Tables", "Unit III: Data Visualization Charts", "Unit IV: Statistical Summary Measures"] },
+                    { type: "AEC", credits: 2, code: "AEC-151", title: "Modern Indian Language (MIL)", units: ["Unit I: Hindi / Sanskrit Literature Basics", "Unit II: Translation & Technical Terminology", "Unit III: Essay & Creative Writing", "Unit IV: Functional Grammar"] },
+                    { type: "SEC", credits: 3, code: "SEC-155", title: "Python Programming for Science", units: ["Unit I: Python Syntax, Loops & Functions", "Unit II: Lists, Tuples & Dictionaries", "Unit III: NumPy Arrays & Scientific Computing", "Unit IV: Plotting Graphs with Matplotlib"] },
+                    { type: "VAC", credits: 2, code: "VAC-154", title: "Health, Wellness & Yoga Education", units: ["Unit I: Holistic Health & Nutrition", "Unit II: Ashtanga Yoga & Pranayama", "Unit III: Stress Management for Students", "Unit IV: Practical Yoga Asanas"] }
+                ]
+            },
+            "B.A": {
+                "Sem 1": [
+                    { type: "Major (DSC-1)", credits: 4, code: "POLS-101", title: "Understanding Political Theory", units: ["Unit I: Nature & Significance of Political Theory", "Unit II: Liberal, Marxist & Feminist Perspectives", "Unit III: Concepts: Liberty, Equality, Justice & Rights", "Unit IV: Democracy & Citizenship Debates"] },
+                    { type: "Minor (DSM-1)", credits: 4, code: "HIST-101", title: "History of India (From Earliest Times to 300 CE)", units: ["Unit I: Sources & Harappan Civilization", "Unit II: Vedic Age & Mahajanapadas", "Unit III: Mauryan Empire & Ashoka's Dhamma", "Unit IV: Post-Mauryan Polity, Economy & Sangam Age"] },
+                    { type: "MDC", credits: 3, code: "MDC-109", title: "Introduction to Himalayan Culture & Tourism", units: ["Unit I: Geography & Folk Culture of Garhwal & Kumaon", "Unit II: Pilgrimage & Eco-Tourism Circuits", "Unit III: Cultural Heritage & Handicrafts", "Unit IV: Sustainable Mountain Tourism"] },
+                    { type: "AEC", credits: 2, code: "AEC-101", title: "Communication Skills in English / Hindi", units: ["Unit I: Verbal & Non-Verbal Communication", "Unit II: Academic Reading & Note Making", "Unit III: Formal Correspondence", "Unit IV: Public Speaking"] },
+                    { type: "SEC", credits: 3, code: "SEC-112", title: "Creative Writing & Journalism Basics", units: ["Unit I: News Reporting & Feature Writing", "Unit II: Editing & Proofreading Techniques", "Unit III: Digital Media & Blogging", "Unit IV: Field Reporting Project"] },
+                    { type: "VAC", credits: 2, code: "VAC-101", title: "Environmental Studies & Sustainability", units: ["Unit I: Ecosystems & Natural Resources", "Unit II: Biodiversity Conservation", "Unit III: Climate Change & Policies", "Unit IV: Community Field Study"] }
+                ]
+            },
+            "B.Com": {
+                "Sem 1": [
+                    { type: "Major (DSC-1)", credits: 4, code: "COMM-101", title: "Financial Accounting (As per Ind-AS)", units: ["Unit I: Accounting Principles, Concepts & Ind-AS", "Unit II: Depreciation Accounting & Inventory Valuation", "Unit III: Final Accounts of Sole Proprietors & NPOs", "Unit IV: Hire Purchase & Branch Accounting"] },
+                    { type: "Minor (DSM-1)", credits: 4, code: "COMM-102", title: "Business Organization & Management", units: ["Unit I: Forms of Business Ownership & MSMEs", "Unit II: Planning, Organizing & Decision Making", "Unit III: Motivation Theories & Leadership Styles", "Unit IV: Controlling & Business Ethics"] },
+                    { type: "MDC", credits: 3, code: "MDC-105", title: "Indian Economy & Contemporary Issues", units: ["Unit I: Features of Indian Economy & NITI Aayog", "Unit II: Agriculture, Industry & Service Sector", "Unit III: Monetary & Fiscal Policy", "Unit IV: Uttarakhand Economy Overview"] },
+                    { type: "AEC", credits: 2, code: "AEC-101", title: "Business Communication", units: ["Unit I: Corporate Communication Channels", "Unit II: Business Letters, Memos & Circulars", "Unit III: Resume & Interview Skills", "Unit IV: Digital Business Etiquette"] },
+                    { type: "SEC", credits: 3, code: "SEC-118", title: "Computerized Accounting with Tally Prime", units: ["Unit I: Company Creation & Ledger Configuration", "Unit II: Voucher Entry & Inventory Masters", "Unit III: GST Billing & Return Filing Basics", "Unit IV: Financial Statement Generation"] },
+                    { type: "VAC", credits: 2, code: "VAC-105", title: "Financial Literacy & Banking", units: ["Unit I: Savings, Budgeting & Investments", "Unit II: Banking Products, UPI & Digital Security", "Unit III: Insurance & Mutual Funds", "Unit IV: Consumer Protection in Finance"] }
+                ]
+            },
+            "BCA": {
+                "Sem 1": [
+                    { type: "Major (DSC-1)", credits: 4, code: "BCA-101", title: "Problem Solving & Programming in C", units: ["Unit I: Algorithms, Flowcharts & C Fundamentals", "Unit II: Control Structures, Loops & Functions", "Unit III: Arrays, Strings & Pointers", "Unit IV: Structures, Unions & File Handling"] },
+                    { type: "Minor (DSM-1)", credits: 4, code: "BCA-102", title: "Computer Fundamentals & Digital Logic", units: ["Unit I: Number Systems & Binary Arithmetic", "Unit II: Boolean Algebra & Logic Gates", "Unit III: Combinational & Sequential Circuits", "Unit IV: Memory Hierarchy & I/O Organization"] },
+                    { type: "MDC", credits: 3, code: "MDC-101", title: "Discrete Mathematics", units: ["Unit I: Sets, Relations & Functions", "Unit II: Propositional & Predicate Logic", "Unit III: Graph Theory & Trees", "Unit IV: Combinatorics & Recurrence Relations"] },
+                    { type: "AEC", credits: 2, code: "AEC-101", title: "Technical English Communication", units: ["Unit I: Technical Documentation Basics", "Unit II: Email & Proposal Writing", "Unit III: Team Collaboration & Presentations", "Unit IV: Comprehension Skills"] },
+                    { type: "SEC", credits: 3, code: "SEC-120", title: "Web Design Workshop (HTML5, CSS3 & JS)", units: ["Unit I: Semantic HTML5 & Forms", "Unit II: CSS3 Flexbox, Grid & Responsive Design", "Unit III: JavaScript DOM Manipulation", "Unit IV: Mini Portfolio Website Project"] },
+                    { type: "VAC", credits: 2, code: "VAC-106", title: "Cyber Security & Digital Ethics", units: ["Unit I: Cyber Threats, Malware & Phishing", "Unit II: Data Privacy & IT Act 2000", "Unit III: Safe Digital Footprints", "Unit IV: Social Media Ethics"] }
+                ]
+            }
+        };
+
+        // -------------------- 3. HNBGU HANDWRITTEN NOTES DATA --------------------
+        const hnbguNotesData = [
+            {
+                id: 101,
+                stream: "B.Sc",
+                sem: "Sem 1 & 2",
+                subject: "Physics (DSC)",
+                title: "Mechanics & Electromagnetism Complete Handwritten Notes",
+                author: "Aditya Semwal (Birla Campus Topper)",
+                pages: 38,
+                preview: "• Moment of Inertia Theorem: I = I_cm + Md² (Parallel Axis Theorem)\n• Maxwell's 4 Equations in Differential & Integral Form.\n• Includes solved derivations of 2022–2025 HNBGU 10-mark long questions."
+            },
+            {
+                id: 102,
+                stream: "B.Sc",
+                sem: "Sem 3",
+                subject: "Organic Chemistry",
+                title: "Reaction Mechanisms, Stereochemistry & Named Reactions",
+                author: "Neha Rawat (B.Sc CBZ, 9.2 SGPA)",
+                pages: 30,
+                preview: "• SN1 vs SN2 Reaction Stereochemistry & Solvent Effects.\n• R/S & E/Z Configuration CIP Priority Rules with HNBGU exam examples.\n• Quick revision chart for Aldol, Cannizzaro & Perkin reactions."
+            },
+            {
+                id: 103,
+                stream: "B.A",
+                sem: "Sem 1 & 2",
+                subject: "Political Science & History",
+                title: "Political Theory & Ancient Indian History Point-Wise Notes",
+                author: "Priyanka Negi (BGR Campus Pauri)",
+                pages: 42,
+                preview: "• Answer writing structure for HNBGU 15-mark descriptive questions (Intro → Thinkers' Views → Critical Analysis → Conclusion).\n• Covers John Rawls' Theory of Justice & Mauryan Administration."
+            },
+            {
+                id: 104,
+                stream: "B.Com",
+                sem: "Sem 1 & 3",
+                subject: "Financial & Corporate Accounting",
+                title: "Ind-AS Financial Accounting & Cost Sheet Solved Formats",
+                author: "Rohan Bisht (SRT Campus Tehri)",
+                pages: 34,
+                preview: "• Complete Balance Sheet & P&L Statement formats as per Companies Act Schedule III.\n• Solved numericals on Hire Purchase, Royalty Accounts & FIFO/LIFO."
+            },
+            {
+                id: 105,
+                stream: "BCA / BBA",
+                sem: "Sem 2 & 3",
+                subject: "Data Structures & DBMS",
+                title: "Data Structures in C & SQL Normalization Exam Notes",
+                author: "Deepak Joshi (BCA Dept, Chauras)",
+                pages: 29,
+                preview: "• Stack, Queue, Linked List & Binary Search Tree (BST) traversals with C code.\n• DBMS Normalization: 1NF, 2NF, 3NF & BCNF explained with simple tables."
+            },
+            {
+                id: 106,
+                stream: "NEP AEC/SEC/VAC",
+                sem: "All UG Semesters",
+                subject: "Environmental Studies & Yoga (VAC)",
+                title: "HNBGU Common VAC & AEC One-Day Exam Revision Booklet",
+                author: "StudyVerse Editorial Team",
+                pages: 22,
+                preview: "• Covers Himalayan Biodiversity Hotspots, National Parks of Uttarakhand (Corbett, Nanda Devi, Valley of Flowers).\n• 100 Most Expected MCQs for HNBGU OMR/Mid-Term tests."
+            }
+        ];
+
+        // -------------------- 4. HNBGU PYQ DATA (2022–2026) --------------------
+        const hnbguPyqData = [
+            {
+                id: "hpyq1",
+                year: "2026",
+                course: "B.Sc (PCM/CBZ)",
+                sem: "Sem 1 & 3",
+                title: "HNBGU NEP 2026 Physics, Chemistry & Botany Question Papers",
+                info: "Official University Papers + 3 Objective Practice MCQs",
+                mcqs: [
+                    { q: "1. What is the SI unit of surface tension?", options: ["N/m²", "N/m", "J/m", "N·m"], answer: 1 },
+                    { q: "2. Which National Park in Uttarakhand is famous for Snow Leopards & Alpine flora?", options: ["Rajaji NP", "Corbett NP", "Nanda Devi & Valley of Flowers", "Dudhwa NP"], answer: 2 },
+                    { q: "3. Under HNBGU NEP 2020, what is the full form of ABC ID?", options: ["Academic Board of Colleges", "Academic Bank of Credits", "All India Board Certificate", "Annual Bachelor Credit"], answer: 1 }
+                ]
+            },
+            {
+                id: "hpyq2",
+                year: "2026",
+                course: "B.A / B.Com / BCA",
+                sem: "Sem 1 & 5",
+                title: "HNBGU NEP 2026 Political Science, Accounting & C Programming Papers",
+                info: "Includes Short Answer Hints + 3 Objective Practice MCQs",
+                mcqs: [
+                    { q: "1. Who authored 'A Theory of Justice' (1971)?", options: ["Robert Nozick", "John Rawls", "Karl Marx", "J.S. Mill"], answer: 1 },
+                    { q: "2. Which accounting concept assumes that a business will continue for the foreseeable future?", options: ["Money Measurement", "Going Concern", "Dual Aspect", "Conservatism"], answer: 1 },
+                    { q: "3. In C programming, which operator is used to access the address of a variable?", options: ["*", "&", "#", "@"], answer: 1 }
+                ]
+            },
+            {
+                id: "hpyq3",
+                year: "2025",
+                course: "All UG Courses",
+                sem: "Sem 1–4",
+                title: "HNBGU 2025 Odd & Even Semester Compiled Question Bank",
+                info: "Major, Minor & MDC Papers • Birla/BGR/SRT Campuses",
+                mcqs: [
+                    { q: "1. Gauss's Law in electrostatics relates electric flux to:", options: ["Enclosed charge", "Magnetic field", "Current density", "Electric potential"], answer: 0 },
+                    { q: "2. How many Fundamental Duties are listed in Article 51A of the Indian Constitution?", options: ["10", "11", "12", "9"], answer: 1 },
+                    { q: "3. Which SQL command is used to retrieve data from a database table?", options: ["GET", "EXTRACT", "SELECT", "FETCH"], answer: 2 }
+                ]
+            },
+            {
+                id: "hpyq4",
+                year: "2024",
+                course: "All UG Courses",
+                sem: "Sem 1–4",
+                title: "HNBGU 2024 NEP Examination Papers (Set A & Set B)",
+                info: "Most Repeated Long Questions Highlighted",
+                mcqs: [
+                    { q: "1. Moment of inertia of a solid sphere about its diameter is:", options: ["(2/5)MR²", "(2/3)MR²", "(1/2)MR²", "MR²"], answer: 0 },
+                    { q: "2. Where is the main campus (Birla Campus) of HNBGU located?", options: ["Dehradun", "Srinagar Garhwal", "Almora", "Haridwar"], answer: 1 },
+                    { q: "3. Which vitamin is synthesized in human skin upon exposure to sunlight?", options: ["Vitamin A", "Vitamin B12", "Vitamin C", "Vitamin D"], answer: 3 }
+                ]
+            },
+            {
+                id: "hpyq5",
+                year: "2023",
+                course: "B.Sc / B.A / B.Com",
+                sem: "NEP Batch 1",
+                title: "HNBGU 2023 First NEP Batch Past Question Papers",
+                info: "Great for understanding question pattern & marking scheme",
+                mcqs: [
+                    { q: "1. Order of matrix A is 3×2 and B is 2×4. What is the order of AB?", options: ["3×4", "2×2", "4×3", "Not defined"], answer: 0 },
+                    { q: "2. Chipko Movement originated in which region of Uttarakhand?", options: ["Chamoli (Garhwal)", "Nainital", "Udham Singh Nagar", "Roorkee"], answer: 0 },
+                    { q: "3. Current ratio is calculated as:", options: ["Current Assets / Current Liabilities", "Fixed Assets / Total Debt", "Net Profit / Sales", "Cash / Inventory"], answer: 0 }
+                ]
+            },
+            {
+                id: "hpyq6",
+                year: "2022",
+                course: "UG Archive",
+                sem: "All Streams",
+                title: "HNBGU 2022 Core Subject Question Paper Archive",
+                info: "Core concepts & foundational numericals",
+                mcqs: [
+                    { q: "1. Escape velocity from Earth is approximately:", options: ["7.9 km/s", "11.2 km/s", "9.8 km/s", "3.0 km/s"], answer: 1 },
+                    { q: "2. Who was the founder of the Mauryan Empire?", options: ["Ashoka", "Bindusara", "Chandragupta Maurya", "Samudragupta"], answer: 2 },
+                    { q: "3. Full form of HTML is:", options: ["Hyper Text Markup Language", "High Tech Modern Language", "Hyperlink Text Management", "Home Tool Markup"], answer: 0 }
+                ]
+            }
+        ];
+
+        // -------------------- STATE VARIABLES --------------------
+        let activeNoticeCat = "All";
+        let activeStream = "All";
+        let activePyqYear = "2026";
+        let searchQuery = "";
+        let currentQuiz = null;
+
+        // Pomodoro State
+        let timerSeconds = 25 * 60;
+        let timerInterval = null;
+        let isTimerRunning = false;
+
+        // -------------------- INITIALIZATION --------------------
+        document.addEventListener("DOMContentLoaded", () => {
+            initTheme();
+            renderNotifications();
+            renderSyllabus();
+            renderNotes();
+            renderPYQs();
+            setupListeners();
+        });
+
+        // -------------------- THEME TOGGLE --------------------
+        function initTheme() {
+            const saved = localStorage.getItem("studyverse-hnbgu-theme");
+            const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+            if (saved === "dark" || (!saved && prefersDark)) {
+                document.documentElement.classList.add("dark");
+                document.getElementById("themeIcon").className = "fa-solid fa-sun text-sm";
+            }
+        }
+
+        document.getElementById("themeToggleBtn").addEventListener("click", () => {
+            const html = document.documentElement;
+            html.classList.toggle("dark");
+            const isDark = html.classList.contains("dark");
+            document.getElementById("themeIcon").className = isDark ? "fa-solid fa-sun text-sm" : "fa-solid fa-moon text-sm";
+            localStorage.setItem("studyverse-hnbgu-theme", isDark ? "dark" : "light");
+        });
+
+        // -------------------- RENDER NOTIFICATIONS --------------------
+        function renderNotifications() {
+            const container = document.getElementById("notificationsList");
+            const q = searchQuery.toLowerCase().trim();
+
+            const filtered = notificationsData.filter(n => {
+                const matchCat = activeNoticeCat === "All" || n.category === activeNoticeCat;
+                const matchSearch = !q || n.title.toLowerCase().includes(q) || n.summary.toLowerCase().includes(q) || n.category.toLowerCase().includes(q);
+                return matchCat && matchSearch;
+            });
+
+            if (filtered.length === 0) {
+                container.innerHTML = `<div class="col-span-full p-8 text-center rounded-2xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 text-sm text-slate-500">No matching HNBGU notifications found.</div>`;
+                return;
+            }
+
+            container.innerHTML = filtered.map(notice => `
+                <div class="p-5 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 hover:border-himalaya-500 transition-all shadow-sm flex flex-col justify-between gap-3">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <span class="px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-himalaya-50 dark:bg-himalaya-900/50 text-himalaya-700 dark:text-himalaya-300">
+                                ${notice.category}
+                            </span>
+                            <div class="flex items-center gap-2 text-xs text-slate-400">
+                                ${notice.isNew ? `<span class="px-2 py-0.5 rounded bg-rose-500 text-white text-[10px] font-extrabold uppercase animate-pulse">New</span>` : ""}
+                                <span><i class="fa-regular fa-calendar mr-1"></i>${notice.date}</span>
+                            </div>
+                        </div>
+                        <h3 class="font-heading font-bold text-base text-navy-900 dark:text-white leading-snug">
+                            ${notice.title}
+                        </h3>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1.5 leading-relaxed">
+                            ${notice.summary}
+                        </p>
+                    </div>
+                    <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+                        <span class="text-[11px] font-mono text-slate-400">${notice.ref}</span>
+                        <button onclick="openNoticeModal('${notice.id}')" class="px-3.5 py-1.5 rounded-lg bg-navy-900 dark:bg-himalaya-600 hover:opacity-90 text-white text-xs font-semibold transition-all flex items-center gap-1.5">
+                            <i class="fa-regular fa-eye"></i> View Notice
+                        </button>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        function openNoticeModal(noticeId) {
+            const notice = notificationsData.find(n => n.id === noticeId);
+            if (!notice) return;
+
+            document.getElementById("noticeModalCat").textContent = notice.category;
+            document.getElementById("noticeModalTitle").textContent = notice.title;
+            document.getElementById("noticeModalRef").textContent = notice.ref;
+            document.getElementById("noticeModalDate").textContent = notice.date;
+            document.getElementById("noticeModalBody").innerHTML = `
+                <p class="font-semibold text-navy-900 dark:text-white">HEMVATI NANDAN BAHUGUNA GARHWAL UNIVERSITY<br><span class="text-xs font-normal text-slate-500">(A Central University) • Srinagar Garhwal, Uttarakhand - 246174</span></p>
+                <p>${notice.fullText}</p>
+                <div class="p-3 rounded-xl bg-amber-50 dark:bg-slate-800 border border-amber-200 dark:border-slate-700 text-xs text-amber-900 dark:text-amber-300">
+                    <strong>Student Helpdesk Note:</strong> Keep your Samarth Portal login credentials & ABC ID ready before visiting the department counter.
+                </div>
+            `;
+
+            document.getElementById("noticeDownloadBtn").onclick = () => {
+                showToast(`Downloading Circular: ${notice.ref}.pdf`);
+                closeModal("noticeModal");
+            };
+
+            openModal("noticeModal");
+        }
+
+        // -------------------- RENDER NEP 2020 SYLLABUS --------------------
+        function renderSyllabus() {
+            const course = document.getElementById("syllabusCourseSelect").value;
+            const sem = document.getElementById("syllabusSemSelect").value;
+            const grid = document.getElementById("syllabusGrid");
+            const summary = document.getElementById("syllabusCreditSummary");
+
+            // Retrieve papers for selected course & sem (with clean structured fallback for Sem 3–6)
+            const courseObj = nepSyllabusDB[course] || nepSyllabusDB["B.Sc"];
+            let papers = courseObj[sem];
+
+            if (!papers) {
+                const semNum = sem.replace("Sem ", "");
+                papers = [
+                    { type: "Major (DSC-Core A)", credits: 4, code: `${course.replace(".", "")}-${semNum}01`, title: `${course} Core Specialization Paper I (${sem})`, units: ["Unit I: Advanced Theoretical Foundations", "Unit II: Analytical Methods & Applications", "Unit III: Experimental / Field Framework", "Unit IV: Contemporary Research Perspectives"] },
+                    { type: "Major (DSC-Core B)", credits: 4, code: `${course.replace(".", "")}-${semNum}02`, title: `${course} Core Specialization Paper II (${sem})`, units: ["Unit I: Core Principles & Models", "Unit II: Quantitative & Qualitative Tools", "Unit III: Case Studies & Problem Solving", "Unit IV: Applied Lab / Project Work"] },
+                    { type: "Minor (DSM)", credits: 4, code: `MIN-${semNum}03`, title: `Interdisciplinary Minor Elective (${sem})`, units: ["Unit I: Foundational Concepts", "Unit II: Cross-Disciplinary Linkages", "Unit III: Applied Techniques", "Unit IV: Assessment & Review"] },
+                    { type: "MDC", credits: 3, code: `MDC-${semNum}04`, title: "Multidisciplinary Elective Course (NEP Basket)", units: ["Unit I: Conceptual Overview", "Unit II: Socio-Scientific Relevance", "Unit III: Himalayan Regional Context", "Unit IV: Practical Application"] },
+                    { type: "SEC", credits: 3, code: `SEC-${semNum}05`, title: "Skill Enhancement & Vocational Lab", units: ["Unit I: Industry-Relevant Toolset", "Unit II: Hands-on Practical Module I", "Unit III: Hands-on Practical Module II", "Unit IV: Viva-Voce & Portfolio"] },
+                    { type: "VAC / Internship", credits: 2, code: `VAC-${semNum}06`, title: "Value Added Course / Community Engagement", units: ["Unit I: Ethics & Civic Responsibility", "Unit II: Field Survey / NSS / NCC Activity", "Unit III: Report Preparation", "Unit IV: Presentation"] }
+                ];
+            }
+
+            const totalCredits = papers.reduce((sum, p) => sum + p.credits, 0);
+
+            summary.innerHTML = `
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-himalaya-600/30 border border-himalaya-500/40 flex items-center justify-center text-himalaya-300 font-bold">NEP</span>
+                    <div>
+                        <div class="text-xs text-slate-300">Selected Curriculum</div>
+                        <div class="font-heading font-bold text-base sm:text-lg">${course} — ${sem} (HNBGU CBCS/NEP Pattern)</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4 text-xs sm:text-sm">
+                    <span class="px-3 py-1.5 rounded-xl bg-white/10 font-semibold">Total Papers: <strong class="text-himalaya-300">${papers.length}</strong></span>
+                    <span class="px-3 py-1.5 rounded-xl bg-himalaya-600 font-bold">Total Credits: ${totalCredits}</span>
+                </div>
+            `;
+
+            grid.innerHTML = papers.map((paper, idx) => `
+                <div class="p-5 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col justify-between gap-4 hover:border-himalaya-500 transition-all">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-2.5">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-himalaya-50 dark:bg-himalaya-900/50 text-himalaya-700 dark:text-himalaya-300">
+                                ${paper.type}
+                            </span>
+                            <span class="text-xs font-bold text-slate-500 dark:text-slate-400">
+                                ${paper.credits} Credits • <span class="font-mono">${paper.code}</span>
+                            </span>
+                        </div>
+                        <h3 class="font-heading font-bold text-base sm:text-lg text-navy-900 dark:text-white leading-snug">
+                            ${paper.title}
+                        </h3>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-2">
+                            Covers 4 structured NEP Units (70 Marks External + 30 Marks Internal/Practical).
+                        </p>
+                    </div>
+                    <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center gap-2">
+                        <button onclick="openUnitSyllabusModal('${course}', '${sem}', ${idx})" class="flex-1 py-2 px-3 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-navy-900 dark:text-white text-xs font-bold transition-colors">
+                            View Unit-wise Syllabus
+                        </button>
+                        <button onclick="showToast('Downloading ${paper.code} (${paper.title}) Syllabus PDF...')" class="p-2 rounded-xl bg-himalaya-600 hover:bg-himalaya-700 text-white text-xs transition-colors" title="Download PDF">
+                            <i class="fa-solid fa-download"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join("");
+
+            // Store currently rendered papers for modal lookup
+            window.currentRenderedSyllabus = papers;
+        }
+
+        function openUnitSyllabusModal(course, sem, idx) {
+            const paper = window.currentRenderedSyllabus[idx];
+            if (!paper) return;
+
+            document.getElementById("sylModalBadge").textContent = `${course} (${sem}) • ${paper.type} • ${paper.credits} Credits`;
+            document.getElementById("sylModalTitle").textContent = `${paper.code}: ${paper.title}`;
+            document.getElementById("sylModalUnits").innerHTML = paper.units.map(u => `
+                <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 font-medium text-navy-900 dark:text-slate-100">
+                    ${u}
+                </div>
+            `).join("");
+
+            document.getElementById("sylModalDownloadBtn").onclick = () => {
+                showToast(`Downloading ${paper.code} Unit-wise Syllabus PDF...`);
+                closeModal("syllabusUnitModal");
+            };
+
+            openModal("syllabusUnitModal");
+        }
+
+        function downloadCompleteSemSyllabus() {
+            const course = document.getElementById("syllabusCourseSelect").value;
+            const sem = document.getElementById("syllabusSemSelect").value;
+            showToast(`Downloading HNBGU ${course} ${sem} Complete NEP Syllabus Booklet.pdf`);
+        }
+
+        // -------------------- RENDER HNBGU HANDWRITTEN NOTES --------------------
+        function renderNotes() {
+            const grid = document.getElementById("notesGrid");
+            const q = searchQuery.toLowerCase().trim();
+
+            const filtered = hnbguNotesData.filter(n => {
+                const matchStream = activeStream === "All" || n.stream === activeStream;
+                const matchSearch = !q || n.title.toLowerCase().includes(q) || n.subject.toLowerCase().includes(q) || n.stream.toLowerCase().includes(q) || n.author.toLowerCase().includes(q);
+                return matchStream && matchSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `<div class="col-span-full p-8 text-center rounded-2xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 text-sm text-slate-500">No handwritten notes match your current filter.</div>`;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(note => `
+                <div class="p-5 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 hover:border-himalaya-500 shadow-sm transition-all flex flex-col justify-between gap-4">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-2.5">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-himalaya-50 dark:bg-himalaya-900/50 text-himalaya-700 dark:text-himalaya-300">
+                                ${note.stream} • ${note.sem}
+                            </span>
+                            <span class="text-xs font-semibold text-slate-400">${note.pages} Pages</span>
+                        </div>
+                        <h3 class="font-heading font-bold text-base sm:text-lg text-navy-900 dark:text-white leading-snug">
+                            ${note.title}
+                        </h3>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-2">
+                            <i class="fa-solid fa-pen-nib text-himalaya-600 mr-1"></i> ${note.author}
+                        </p>
+                    </div>
+                    <div class="pt-3 border-t border-slate-100 dark:border-slate-800 grid grid-cols-2 gap-2">
+                        <button onclick="openNotePreview(${note.id})" class="py-2 px-3 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-navy-900 dark:text-white text-xs font-bold transition-colors flex items-center justify-center gap-1.5">
+                            <i class="fa-regular fa-eye"></i> Preview
+                        </button>
+                        <button onclick="showToast('Downloading ${note.title.replace(/'/g, "")}.pdf')" class="py-2 px-3 rounded-xl bg-himalaya-600 hover:bg-himalaya-700 text-white text-xs font-bold transition-colors flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-download"></i> PDF
+                        </button>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        function openNotePreview(id) {
+            const note = hnbguNotesData.find(n => n.id === id);
+            if (!note) return;
+
+            document.getElementById("modalNoteBadge").textContent = `${note.stream} • ${note.subject} (${note.sem})`;
+            document.getElementById("modalNoteTitle").textContent = note.title;
+            document.getElementById("modalNoteAuthor").textContent = note.author;
+            document.getElementById("modalNotePages").textContent = `${note.pages} Pages PDF`;
+            document.getElementById("modalNoteContent").textContent = note.preview;
+
+            document.getElementById("modalDownloadBtn").onclick = () => {
+                showToast(`Downloading "${note.title}.pdf"...`);
+                closeModal("notePreviewModal");
+            };
+
+            openModal("notePreviewModal");
+        }
+
+        // -------------------- RENDER PYQs & MCQ QUIZ --------------------
+        function renderPYQs() {
+            const grid = document.getElementById("pyqGrid");
+            const q = searchQuery.toLowerCase().trim();
+
+            let filtered = hnbguPyqData.filter(p => {
+                const matchYear = p.year === activePyqYear;
+                const matchSearch = !q || p.title.toLowerCase().includes(q) || p.course.toLowerCase().includes(q);
+                return matchYear && matchSearch;
+            });
+
+            if (filtered.length === 0) {
+                filtered = hnbguPyqData.filter(p => p.year === activePyqYear);
+            }
+
+            grid.innerHTML = filtered.map(pyq => `
+                <div class="p-5 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col justify-between gap-4 hover:border-himalaya-500 transition-all">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-2">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-navy-900 dark:bg-slate-800 text-white dark:text-himalaya-300">
+                                ${pyq.course} • ${pyq.sem}
+                            </span>
+                            <span class="text-xs font-bold text-himalaya-600 dark:text-himalaya-400">Year ${pyq.year}</span>
+                        </div>
+                        <h3 class="font-heading font-bold text-base sm:text-lg text-navy-900 dark:text-white">${pyq.title}</h3>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">${pyq.info}</p>
+                    </div>
+                    <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-2.5">
+                        <button onclick="showToast('Downloading HNBGU ${pyq.year} ${pyq.course} PYQ Paper.pdf')" class="flex-1 py-2.5 px-4 rounded-xl bg-navy-900 dark:bg-slate-800 hover:opacity-90 text-white text-xs font-bold transition-all flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-file-arrow-down"></i> Download PYQ
+                        </button>
+                        <button onclick="openQuizModal('${pyq.id}')" class="flex-1 py-2.5 px-4 rounded-xl bg-himalaya-600 hover:bg-himalaya-700 text-white text-xs font-bold transition-all flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-circle-play"></i> MCQ Practice
+                        </button>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        function openQuizModal(pyqId) {
+            currentQuiz = hnbguPyqData.find(p => p.id === pyqId);
+            if (!currentQuiz) return;
+
+            document.getElementById("quizModalYear").textContent = `HNBGU ${currentQuiz.course} • ${currentQuiz.year} Objective Practice`;
+            document.getElementById("quizModalTitle").textContent = currentQuiz.title;
+            document.getElementById("quizScoreBanner").textContent = "Answer all 3 MCQs & click Submit";
+
+            document.getElementById("quizBody").innerHTML = currentQuiz.mcqs.map((mcq, qIdx) => `
+                <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
+                    <p class="font-semibold text-sm text-navy-900 dark:text-white mb-3">${mcq.q}</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        ${mcq.options.map((opt, oIdx) => `
+                            <label id="opt-${qIdx}-${oIdx}" class="flex items-center gap-2.5 p-2.5 rounded-xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-700 cursor-pointer hover:border-himalaya-500 text-xs sm:text-sm transition-all">
+                                <input type="radio" name="mcq-${qIdx}" value="${oIdx}" class="accent-himalaya-600">
+                                <span>${opt}</span>
+                            </label>
+                        `).join("")}
+                    </div>
+                </div>
+            `).join("");
+
+            openModal("quizModal");
+        }
+
+        function evaluateQuiz() {
+            if (!currentQuiz) return;
+            let score = 0;
+
+            currentQuiz.mcqs.forEach((mcq, qIdx) => {
+                const selected = document.querySelector(`input[name="mcq-${qIdx}"]:checked`);
+                const correctLabel = document.getElementById(`opt-${qIdx}-${mcq.answer}`);
+                correctLabel.classList.add("!border-emerald-500", "!bg-emerald-50", "dark:!bg-emerald-950/60", "font-bold");
+
+                if (selected) {
+                    const val = parseInt(selected.value, 10);
+                    if (val === mcq.answer) {
+                        score++;
+                    } else {
+                        document.getElementById(`opt-${qIdx}-${val}`).classList.add("!border-rose-500", "!bg-rose-50", "dark:!bg-rose-950/60");
+                    }
+                }
+            });
+
+            document.getElementById("quizScoreBanner").innerHTML = `Score: <span class="underline">${score} / ${currentQuiz.mcqs.length}</span> (${Math.round((score / currentQuiz.mcqs.length) * 100)}%)`;
+            showToast(`Quiz Evaluated! You scored ${score}/${currentQuiz.mcqs.length}`);
+        }
+
+        // -------------------- HNBGU NEP SGPA/CGPA CALCULATOR --------------------
+        function calculateHnbguPercentage() {
+            const val = parseFloat(document.getElementById("sgpaInput").value);
+            const pctEl = document.getElementById("sgpaPercentageText");
+            const divEl = document.getElementById("sgpaDivisionText");
+
+            if (isNaN(val) || val < 0 || val > 10) {
+                showToast("Please enter a valid SGPA/CGPA between 0.00 and 10.00");
+                return;
+            }
+
+            // Standard HNBGU NEP conversion (SGPA * 10)
+            const percentage = (val * 10).toFixed(2);
+            pctEl.textContent = `${percentage}%`;
+
+            let division = "Pass";
+            if (val >= 9.0) division = "O (Outstanding) • First Div with Distinction";
+            else if (val >= 8.0) division = "A+ (Excellent) • First Division";
+            else if (val >= 7.0) division = "A (Very Good) • First Division";
+            else if (val >= 6.0) division = "B+ (Good) • First Division";
+            else if (val >= 5.0) division = "B (Above Average) • Second Division";
+            else if (val >= 4.0) division = "P (Pass)";
+            else division = "F (Back Paper / Re-appear)";
+
+            divEl.textContent = division;
+            showToast(`Calculated: ${percentage}% (${division.split("•")[0].trim()})`);
+        }
+
+        // -------------------- POMODORO TIMER --------------------
+        function updateTimerDisplay() {
+            const mins = String(Math.floor(timerSeconds / 60)).padStart(2, "0");
+            const secs = String(timerSeconds % 60).padStart(2, "0");
+            document.getElementById("pomodoroDisplay").textContent = `${mins}:${secs}`;
+        }
+
+        function togglePomodoro() {
+            const btn = document.getElementById("startTimerBtn");
+            if (isTimerRunning) {
+                clearInterval(timerInterval);
+                isTimerRunning = false;
+                btn.innerHTML = `<i class="fa-solid fa-play"></i> <span>Resume</span>`;
+            } else {
+                isTimerRunning = true;
+                btn.innerHTML = `<i class="fa-solid fa-pause"></i> <span>Pause</span>`;
+                timerInterval = setInterval(() => {
+                    if (timerSeconds > 0) {
+                        timerSeconds--;
+                        updateTimerDisplay();
+                    } else {
+                        clearInterval(timerInterval);
+                        isTimerRunning = false;
+                        showToast("25-Minute Study Session Completed! Take a short break.");
+                        resetPomodoro();
+                    }
+                }, 1000);
+            }
+        }
+
+        function resetPomodoro() {
+            clearInterval(timerInterval);
+            isTimerRunning = false;
+            timerSeconds = 25 * 60;
+            updateTimerDisplay();
+            document.getElementById("startTimerBtn").innerHTML = `<i class="fa-solid fa-play"></i> <span>Start</span>`;
+        }
+
+        // -------------------- EVENT LISTENERS & HELPERS --------------------
+        function setupListeners() {
+            // Mobile Menu
+            document.getElementById("mobileMenuBtn").addEventListener("click", () => {
+                document.getElementById("mobileDrawer").classList.toggle("hidden");
+            });
+
+            // Notification Tabs
+            document.querySelectorAll(".notice-tab").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    document.querySelectorAll(".notice-tab").forEach(b => {
+                        b.className = "notice-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-himalaya-500 transition-all";
+                    });
+                    btn.className = "notice-tab active px-3.5 py-2 rounded-xl text-xs font-bold bg-navy-900 dark:bg-himalaya-600 text-white shadow-sm transition-all";
+                    activeNoticeCat = btn.getAttribute("data-notice-cat");
+                    renderNotifications();
+                });
+            });
+
+            // Syllabus Selectors
+            document.getElementById("syllabusCourseSelect").addEventListener("change", renderSyllabus);
+            document.getElementById("syllabusSemSelect").addEventListener("change", renderSyllabus);
+
+            // Notes Stream Tabs
+            document.querySelectorAll(".stream-tab").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    document.querySelectorAll(".stream-tab").forEach(b => {
+                        b.className = "stream-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-himalaya-500 transition-all";
+                    });
+                    btn.className = "stream-tab active px-3.5 py-2 rounded-xl text-xs font-bold bg-himalaya-600 text-white shadow-sm transition-all";
+                    activeStream = btn.getAttribute("data-stream");
+                    renderNotes();
+                });
+            });
+
+            // PYQ Year Tabs
+            document.querySelectorAll(".year-tab").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    document.querySelectorAll(".year-tab").forEach(b => {
+                        b.className = "year-tab px-3.5 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-himalaya-600 transition-all";
+                    });
+                    btn.className = "year-tab active px-3.5 py-1.5 rounded-lg text-xs font-bold bg-himalaya-600 text-white transition-all";
+                    activePyqYear = btn.getAttribute("data-year");
+                    renderPYQs();
+                });
+            });
+
+            // Global Search Bar (syncs across Notifications, Notes & PYQs)
+            const desktopSearch = document.getElementById("globalSearchInput");
+            const mobileSearch = document.getElementById("mobileSearchInput");
+            const clearBtn = document.getElementById("clearSearchBtn");
+
+            function applySearch(val) {
+                searchQuery = val;
+                desktopSearch.value = val;
+                mobileSearch.value = val;
+                clearBtn.classList.toggle("hidden", !val);
+                renderNotifications();
+                renderNotes();
+                renderPYQs();
+            }
+
+            desktopSearch.addEventListener("input", e => applySearch(e.target.value));
+            mobileSearch.addEventListener("input", e => applySearch(e.target.value));
+            clearBtn.addEventListener("click", () => applySearch(""));
+
+            // Newsletter Form
+            document.getElementById("newsletterForm").addEventListener("submit", e => {
+                e.preventDefault();
+                const input = document.getElementById("newsletterEmail");
+                showToast(`Subscribed ${input.value} to HNBGU Exam Alerts!`);
+                input.value = "";
+            });
+        }
+
+        function quickFilterCourse(course) {
+            // Filter notes stream & scroll smoothly
+            const targetTab = document.querySelector(`.stream-tab[data-stream="${course}"]`);
+            if (targetTab) {
+                targetTab.click();
+            }
+            // Also sync syllabus dropdown if matching UG programme
+            const courseMap = { "B.Sc": "B.Sc", "B.A": "B.A", "B.Com": "B.Com", "BCA / BBA": "BCA" };
+            if (courseMap[course]) {
+                document.getElementById("syllabusCourseSelect").value = courseMap[course];
+                renderSyllabus();
+            }
+            document.getElementById("syllabus").scrollIntoView({ behavior: "smooth" });
+        }
+
+        function handleCommunitySubmit(e) {
+            e.preventDefault();
+            closeModal("communityModal");
+            showToast("Welcome to StudyVerse HNBGU Student Network!");
+        }
+
+        function openModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        let toastTimer;
+        function showToast(msg) {
+            const toast = document.getElementById("toastNotification");
+            document.getElementById("toastMessage").textContent = msg;
+            toast.classList.remove("translate-y-24", "opacity-0");
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add("translate-y-24", "opacity-0");
+            }, 3400);
+        }
+    </script>
+</body>
+</html>
+```
