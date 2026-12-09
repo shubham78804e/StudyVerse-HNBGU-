@@ -1,0 +1,33 @@
+[
+  {
+    "course": "",
+    "semester": "Sem 3",
+    "paper": "Minor-I: Macro Economics-I",
+    "type": "Minor",
+    "credits": "4",
+    "teaching_learning_process": "Lectures and tutorials",
+    "course_learning_outcomes": [
+      "CO1: Define and explain basic macroeconomic concepts, including GDP, national income, consumption, investment, and money supply.",
+      "CO2: Explain the consumption function, multiplier, accelerator, national income determination, fiscal policy, quantity theory, and liquidity preference theory.",
+      "CO3: Apply macroeconomic theories to examine income determination, government fiscal actions, and monetary policy interventions.",
+      "CO4: Analyse macroeconomic issues such as limitations of GDP, fluctuations in economic activity, and effectiveness of fiscal and monetary policies."
+    ],
+    "units": [
+      "Unit 1 - Introduction: Concept and significance of macroeconomics; Macroeconomic issues in an economy. Concepts of GDP and National Income; measurement of national income and related aggregates; nominal and real income; limitations of the GDP concept. Actual GDP and potential GDP.",
+      "Unit 2 - Consumption Function: Aggregate expenditure; consumption function; investment function; equilibrium GDP; autonomous expenditure; Concept of multiplier and accelerator.",
+      "Unit 3 - Money in a Modern Economy: Concept of money in a modern economy; functions of money; monetary aggregates; demand for money; quantity theory of Money; liquidity preference and rate of interest; money supply and credit creation.",
+      "Unit 4 - Monetary and Fiscal policy: Monetary Policy: Objectives and instruments. Fiscal Policy- Objectives and instruments; impact of changes in government expenditure and taxes."
+    ],
+    "suggested_readings": [
+      "Mankiw, N. G. (2022). Macroeconomics (11th ed.). Worth Publishers/Macmillan Learning.",
+      "Dornbusch, R., Fischer, S., & Startz, R. (2018). Macroeconomics (13th ed.). McGraw-Hill Education.",
+      "Blanchard, O. (2021). Macroeconomics (8th ed.). Pearson.",
+      "Froyen, R. T. (2013). Macroeconomics: Theories and Policies (10th ed.). Pearson.",
+      "Ahuja, H. L. (2023). Macroeconomics: Theory and Policy. S. Chand Publishing.",
+      "Jhingan, M. L. (2022). Macroeconomic Theory. Vrinda Publications.",
+      "Shapiro, E. (2013). Macroeconomic Analysis. Galgotia Publications.",
+      "Gupta, S. B. (2020). Monetary Economics: Institutions, Theory and Policy. S. Chand Publishing.",
+      "Vaish, M. C. (2010). Macroeconomic Theory. Vikas Publishing House."
+    ]
+  }
+]
